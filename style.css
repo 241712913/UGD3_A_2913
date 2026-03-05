@@ -1,0 +1,87 @@
+html, body {
+height: 100%;
+width: 100%;
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+.Background{
+height: 100vh;
+width: 100vw;
+
+background-image: url("BGround.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.box{
+width: 350px;
+background: rgba(255,255,255,0.95);
+padding: 30px;
+
+border-radius: 10px;
+box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+
+display: flex;
+flex-direction: column;
+}
+
+.box h3{
+text-align: center;
+font-size: 30px;
+margin-bottom: 10px;
+margin-top: 10px;
+}
+
+.box hr{
+border: 1px solid #d6d6d6;
+margin: 15px 0;
+}
+
+.box label{
+font-weight: bold;
+margin-top: 10px;
+}
+
+.box input{
+width: 100%;
+height: 35px;
+
+border: 1px solid #ccc;
+border-radius: 5px;
+
+padding-left: 10px;
+margin-top: 5px;
+}
+
+#error{
+color: red;
+font-size: 14px;
+margin-top: 10px;
+text-align: center;
+}
+
+.box button{
+width: 120px;
+height: 35px;
+
+background: #1e88e5;
+color: white;
+
+border: none;
+border-radius: 6px;
+
+cursor: pointer;
+margin: auto;
+transition: 0.3s;
+}
+
+.box button:hover{
+background: #c0ac15;
+transform: scale(1.05);
+}

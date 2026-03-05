@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form Sign In</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="Background">
+
+<div class="box">
+
+<h3>Form Sign In</h3>
+<hr>
+
+<label>Username</label>
+<input type="text" id="username" placeholder="Masukkan Username">
+
+<label>Password</label>
+<input type="password" id="password" placeholder="Masukkan Password">
+
+<p id="error"></p>
+
+<hr>
+
+<button id="signin">Sign In</button>
+
+</div>
+
+</div>
+
+<script>
+
+document.getElementById("signin").onclick = function(){
+
+let user = document.getElementById("username").value;
+let pass = document.getElementById("password").value;
+let error = document.getElementById("error");
+
+if(user === "" || pass === ""){
+error.innerText = "Username atau Password tidak boleh kosong";
+}
+else{
+window.location.href = "https://www.instagram.com/yemimaasrgh_?igsh=NWoxd3ZhaWJnOWUz&utm_source=qr";
+}
+
+}
+
+</script>
+
+</body>
+</html>
