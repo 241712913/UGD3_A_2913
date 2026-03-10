@@ -43,6 +43,12 @@ let error = document.getElementById("error");
 if(user === "" || pass === ""){
 error.innerText = "Username atau Password tidak boleh kosong";
 }
+else if(pass.length < 8){
+error.innerText = "Password minimal 8 karakter";
+}
+else if(pass.length > 16){
+error.innerText = "Password maksimal 16 karakter";
+}
 else{
 window.location.href = "https://www.instagram.com/yemimaasrgh_?igsh=NWoxd3ZhaWJnOWUz&utm_source=qr";
 }
